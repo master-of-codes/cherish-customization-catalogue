@@ -1,0 +1,25 @@
+{
+  "name": "Cherish Customization",
+  "short_name": "Cherish",
+  "description": "Premium customized gifts and handmade surprises for your loved ones",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8f5ff",
+  "theme_color": "#c084fc",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "assets/logo.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/logo.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["gifts", "lifestyle", "shopping"]
+}
